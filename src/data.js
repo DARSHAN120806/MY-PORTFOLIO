@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Darshan Palkar', email: 'darshanpalkar18@gmail.com',
-  github: 'https://github.com/DARSHAN120806', linkedin: 'https://www.linkedin.com/in/darshan-palkar',
+  github: 'https://github.com/DARSHAN120806', linkedin: 'https://www.linkedin.com/in/darshan-palkar-023bb6329',
   location: 'Karjat, Maharashtra, India', portrait: '/darshan-portrait.png', heroVisual: 'profile',
   resume: '/Darshan_Palkar_Resume.pdf',
 };
