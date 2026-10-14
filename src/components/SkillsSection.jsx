@@ -17,6 +17,6 @@ export default function SkillsSection() {
   return <section id="skills" className="resume-skills section-shell section-padding" aria-label="Skills and technologies">
     <div className="section-heading"><div><p className="eyebrow"><span>03 /</span> SKILLS & TECHNOLOGIES</p><AnimatedHeading text="The skills behind" accent="the work."/></div><p>My complete toolkit, from languages<br/>and frameworks to data and leadership.</p></div>
     <div className="skills-summary"><span><Code2 size={20} aria-hidden="true"/> THE COMPLETE TOOLKIT</span><span>8 AREAS OF EXPERTISE</span></div>
-    <FlowingMenu items={resumeSkillGroups.map((group,index)=>({id:`skill-group-${index+1}`,link:`#skill-group-${index+1}`,text:group.title,image:'/skill-code.svg',skills:group.items,number:String(index+1).padStart(2,'0')}))} speed={15} textColor="#f0ebdf" bgColor="#151515" marqueeBgColor="#ff6a3d" marqueeTextColor="#151515" borderColor="#363634"/>
+    <FlowingMenu items={resumeSkillGroups.map((group,index)=>({id:`skill-group-${index+1}`,link:`#skill-group-${index+1}`,text:group.title,image:'/skill-code.svg',skills:group.items,number:String(index+1).padStart(2,'0')}))} speed={24} textColor="#f0ebdf" bgColor="#151515" marqueeBgColor="#ff6a3d" marqueeTextColor="#151515" borderColor="#363634"/>
   </section>;
 }

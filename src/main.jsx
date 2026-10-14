@@ -9,4 +9,5 @@ import './interactions.css';
 import './developer-card.css';
 import './profile-card-theme.css';
 import './skills-section.css';
+import './readability.css';
 createRoot(document.getElementById('root')).render(<App />);

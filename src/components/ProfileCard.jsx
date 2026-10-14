@@ -134,8 +134,8 @@ const ProfileCard = ({
       const dt = Math.min(0.05, (now - last) / 1000 || 0);
       last = now;
       const slow = now < slowUntil;
-      const stiffness = slow ? 24 : 120;
-      const damping = slow ? 9 : 16;
+      const stiffness = slow ? 20 : 85;
+      const damping = slow ? 10 : 20;
       const steps = Math.max(1, Math.ceil(dt / (1 / 120)));
       const h = dt / steps;
       for (let i = 0; i < steps; i++) {
@@ -144,7 +144,7 @@ const ProfileCard = ({
           axis.p += axis.v * h;
         }
       }
-      const tau = light.target > light.p ? 0.18 : slow ? 0.9 : 0.45;
+      const tau = light.target > light.p ? 0.3 : slow ? 1 : 0.65;
       light.p += (light.target - light.p) * (1 - Math.exp(-dt / tau));
       write();
       const moving =

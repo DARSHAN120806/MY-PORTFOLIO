@@ -38,10 +38,15 @@ function MenuItem({id,link,text,image,skills,number,speed,textColor,marqueeBgCol
     const direction=event.clientY && event.clientY-rect.top>rect.height/2?1:-1;
     transitionRef.current?.kill();
     gsap.killTweensOf([marqueeRef.current,innerRef.current],'y');
-    const timeline=gsap.timeline({defaults:{duration:reduceRef.current?0:0.55,ease:'expo.out'}});
+    const timeline=gsap.timeline({defaults:{duration:reduceRef.current?0:0.8,ease:'power3.out'}});
     transitionRef.current=timeline;
     if(enter){
-      timeline.set(marqueeRef.current,{y:`${direction*101}%`},0).set(innerRef.current,{y:`${-direction*101}%`},0).to([marqueeRef.current,innerRef.current],{y:'0%'},0);
+      if(!itemRef.current.dataset.flowStarted){
+        gsap.set(marqueeRef.current,{y:`${direction*101}%`});
+        gsap.set(innerRef.current,{y:`${-direction*101}%`});
+        itemRef.current.dataset.flowStarted='true';
+      }
+      timeline.to([marqueeRef.current,innerRef.current],{y:'0%'},0);
       animationRef.current?.play();
     }else{
       timeline.to(marqueeRef.current,{y:`${direction*101}%`},0).to(innerRef.current,{y:`${-direction*101}%`},0);

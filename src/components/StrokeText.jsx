@@ -175,6 +175,7 @@ const StrokeText = ({
     if (trigger === 'hover') {
       setEnd();
       const play = () => {
+        if (timeline?.isActive()) return;
         timeline?.kill();
         timeline = build();
         timeline.play(0);
