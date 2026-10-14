@@ -1,0 +1,5 @@
+.portrait-frame { background: var(--bg) url('/portrait-placeholder.svg') center / contain no-repeat; }
+.hero-social > a { min-width: 44px; }
+.hero-bottom > a { min-height: 44px; }
+.filters button { min-height: 44px; }
+@media(max-width:540px) { .hero-social > a { min-width: 44px; } .hero-social { gap: 6px; } .hero-social > span:last-child { flex-basis: 100%; margin-top: 5px; } }
