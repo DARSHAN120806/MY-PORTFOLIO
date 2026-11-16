@@ -10,4 +10,6 @@ import './developer-card.css';
 import './profile-card-theme.css';
 import './skills-section.css';
 import './readability.css';
+import './project-art-new.css';
+import './theme-light.css';
 createRoot(document.getElementById('root')).render(<App />);

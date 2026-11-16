@@ -1,0 +1,38 @@
+/* Light theme: solid navy + cobalt palette (no gradients). Activated by <html data-theme="light">. */
+:root{transition:background-color .35s,color .35s}
+:root[data-theme="light"]{--bg:#f3f5fa;--surface:#ffffff;--surface-2:#e8ecf5;--fg:#0b1530;--muted:#4a5470;--accent:#2346e8;--line:#dde3ee;color-scheme:light}
+:root[data-theme="light"] body{background:var(--bg)}
+[data-theme="light"] ::selection{background:#2346e8;color:#fff}
+[data-theme="light"] .nav>a>span{color:#7c86a0}
+[data-theme="light"] .primary,[data-theme="light"] .contact-arrow,[data-theme="light"] .expertise-strip,[data-theme="light"] .skip-link{color:#fff}
+[data-theme="light"] .primary:hover,[data-theme="light"] .contact-arrow:hover{background:#1733b8}
+[data-theme="light"] .nav .nav-contact{background:#0b1530;color:#fff;border-color:#0b1530}
+[data-theme="light"] .nav .nav-contact:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+[data-theme="light"] .expertise-strip{background:#0b1530}
+[data-theme="light"] .expertise-strip i{color:#7d97ff}
+[data-theme="light"] .status-dot{background:#16a34a;box-shadow:0 0 0 4px #16a34a22}
+[data-theme="light"] .hero-social>a:hover{color:var(--accent)}
+[data-theme="light"] .project-dialog::backdrop{background:#0b1530b3}
+[data-theme="light"] .project-dialog{box-shadow:0 24px 60px #0b153026}
+[data-theme="light"] .skill-card:hover,[data-theme="light"] .skill-card:focus-within{background:#eef2ff}
+[data-theme="light"] .timeline-item:hover::before{box-shadow:0 0 0 5px #2346e822}
+[data-theme="light"] .featured-card .project-art{border:1px solid var(--line)}
+[data-theme="light"] .project-row:hover{background:#eef2ff}
+[data-theme="light"] .filters button.active{color:#fff;background:var(--accent);border-color:var(--accent)}
+[data-theme="light"] .recognition,[data-theme="light"] .skill-card{background:var(--surface)}
+[data-theme="light"] .facts b>span,[data-theme="light"] .index-header h3>span{color:var(--accent)}
+
+/* Profile card: keep the 3D tilt, drop holographic gradients; solid cobalt backdrop behind the photo */
+[data-theme="light"] .developer-profile{--pc-frame:#ffffff!important;--pc-frame-edge:#dde3ee!important;--pc-tile:#f3f5fa!important;--pc-ink:#0b1530!important;--pc-muted:#4a5470!important;--pc-backdrop:#e9e1d3!important}
+[data-theme="light"] .developer-profile .profile-card__body{box-shadow:0 18px 40px #0b15301f;border:1px solid #dde3ee}
+[data-theme="light"] .developer-profile .profile-card__holo,
+[data-theme="light"] .developer-profile .profile-card__holo-glow,
+[data-theme="light"] .developer-profile .profile-card__holo-shift,
+[data-theme="light"] .developer-profile .profile-card__sheen,
+[data-theme="light"] .developer-profile .profile-card__glare,
+[data-theme="light"] .developer-profile .profile-card__shade{display:none!important}
+[data-theme="light"] .developer-profile .profile-card__scrim{background:none!important}
+[data-theme="light"] .developer-profile .profile-card__info{left:12px;right:12px;bottom:12px;padding:10px 14px;background:#ffffff;box-shadow:0 4px 14px #0b15301a;border-radius:10px;color:#0b1530}
+[data-theme="light"] .developer-profile .profile-card__title{color:#4a5470!important}
+[data-theme="light"] .developer-profile .profile-card__contact{background:#2346e8;color:#ffffff;border-color:#2346e8}
+[data-theme="light"] .developer-profile .profile-card__contact:hover{background:#1733b8;color:#fff;border-color:#1733b8}

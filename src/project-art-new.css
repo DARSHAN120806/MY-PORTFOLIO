@@ -1,0 +1,34 @@
+/* Featured-card art for Securelytics, NeuraVol and the Agent Harness (same flat, solid style as the originals) */
+.art-fraud{background:#d9cfe3;color:#3a2f4a}
+.txn-stream{position:absolute;left:50%;top:70px;width:min(250px,80%);transform:translateX(-50%) rotate(-4deg);display:flex;flex-direction:column;gap:8px;transition:transform .7s var(--motion-ease,ease)}
+.txn-row{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;background:#f3eef8;border:1px solid #a897bd;border-radius:5px;padding:9px 11px;font-size:8px;letter-spacing:.8px;box-shadow:4px 5px 0 #b9a9cc}
+.txn-row b{font-family:var(--heading);font-size:13px;letter-spacing:-.2px}
+.txn-row em{font-style:normal;font-size:7px;letter-spacing:1px;padding:3px 6px;border-radius:3px;font-weight:700}
+.txn-row .ok{background:#cfe3cf;color:#2e5631}
+.txn-row .block{background:#a8324a;color:#fff}
+.txn-row.flagged{border-color:#a8324a;transform:translateX(12px)}
+.art-fraud .small-dot{background:#a8324a}
+.project-visual-button:hover .txn-stream{transform:translateX(-50%) rotate(0deg) scale(1.04)}
+
+.art-surface{background:#cfe0dc;color:#24413c}
+.vol-grid{position:absolute;left:50%;top:72px;width:min(240px,78%);height:130px;transform:translateX(-50%) skewX(-12deg);display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(3,1fr);gap:5px;align-items:end;transition:transform .7s var(--motion-ease,ease)}
+.vol-grid i{display:block;background:#4f8a7f;border-radius:2px 2px 0 0;align-self:end;opacity:.55}
+.vol-grid i:nth-child(n+8){background:#2f6b60;opacity:.75}
+.vol-grid i:nth-child(n+15){background:#1d4a42;opacity:1}
+.project-visual-button:hover .vol-grid{transform:translateX(-50%) skewX(0deg) scale(1.05)}
+
+.art-agent{background:#e8dcc4;color:#4a3a1f}
+.chat-stack{position:absolute;left:50%;top:66px;width:min(250px,82%);transform:translateX(-50%);display:flex;flex-direction:column;gap:8px}
+.chat-bubble{display:inline-flex;align-items:center;gap:7px;font-size:10px;padding:8px 11px;border-radius:12px;width:fit-content;max-width:100%;border:1px solid #c4ae86;transition:transform .7s var(--motion-ease,ease)}
+.chat-bubble.customer{background:#fbf6ec;align-self:flex-end;border-bottom-right-radius:3px}
+.chat-bubble.tool{background:#4a3a1f;color:#f3e9d4;border-color:#4a3a1f;font-size:8px;letter-spacing:.6px;border-radius:4px;align-self:center}
+.chat-bubble.agent{background:#f6efe0;border-bottom-left-radius:3px;box-shadow:4px 5px 0 #cdb88f}
+.art-agent .small-dot{background:#b36b12}
+.project-visual-button:hover .chat-bubble.customer{transform:translateX(-6px)}
+.project-visual-button:hover .chat-bubble.agent{transform:translateX(6px)}
+
+/* Header actions (theme toggle + mobile menu) */
+.header-actions{display:flex;align-items:center;gap:6px}
+.theme-toggle{border:1px solid var(--line);transition:background .2s,color .2s,transform .3s}
+.theme-toggle:hover{color:var(--accent);transform:rotate(-15deg)}
+@media(max-width:1100px){.site-header{gap:12px}}
