@@ -2,7 +2,7 @@ export const profile = {
   name: 'Darshan Palkar', email: 'darshanpalkar18@gmail.com',
   github: 'https://github.com/DARSHAN120806', linkedin: 'https://www.linkedin.com/in/darshan-palkar-023bb6329',
   location: 'Karjat, Maharashtra, India', portrait: '/darshan-portrait.png', heroVisual: 'profile',
-  resume: '/Darshan_Palkar_Resume.pdf?v=2026-11-17',
+  resume: '/Darshan_Palkar_Resume.pdf?v=2026-11-28',
 };
 export const projects = [
   { id:'securelytics', name:'Securelytics', category:'AI / ML', subtitle:'Fraud, caught as it happens.', description:'A real-time fraud detection pipeline that scores every card transaction as it streams in, with an explanation for every alert.', details:['Kafka streams transactions to a processor that builds 22 live card-history features in a Redis feature store, scores them with an ML model plus expert rules, and writes decisions to PostgreSQL.','Four models (XGBoost, LightGBM, CatBoost, HistGradientBoosting) were trained and compared on an unseen test period of 555,719 transactions; XGBoost reached 0.978 PR-AUC with 93.4% recall at about 9 ms per transaction.','A light/dark web dashboard lets an admin watch alerts live and switch the active model in one click; FastAPI exposes scoring and alert endpoints.','Trained on the simulated Sparkov dataset, so real-world accuracy would be lower; the streaming engineering is what transfers.'], stack:['Python','Apache Kafka','Redis','XGBoost','PostgreSQL','FastAPI','Docker'], visual:'fraud', source:'Securelytics project documentation (private repository)' },
