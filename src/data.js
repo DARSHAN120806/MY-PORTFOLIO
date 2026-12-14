@@ -4,7 +4,6 @@ export const profile = {
   location: 'Karjat, Maharashtra, India', portrait: '/darshan-portrait.png', heroVisual: 'profile',
   resume: '/Darshan_Palkar_Resume.pdf?v=2026-12-14',
 };
-
 export const internship = {
   date: 'December 4, 2026 — Present',
   title: 'Software Developer Intern',
